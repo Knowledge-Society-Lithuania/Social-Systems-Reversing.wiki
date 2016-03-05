@@ -1,12 +1,14 @@
 # Welcome to the Social-Systems-Reversing wiki!
-`[TOC]`
+
 
 ## Strategic View
 
-### Gama Male
+### Alpha
 
-### Alpha and Beta
+### Beta
 
-### Omega Male
+### Gamma
 
-###
+### Omega
+
+### Sigma
